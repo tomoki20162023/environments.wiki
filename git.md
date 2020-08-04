@@ -2,7 +2,7 @@
 
 ## Windows 10
 * GitHub Desktopを利用中
-* XDG_CONFIG_HOME=%CYGWIN_HOME%\\.config\\git\\ignore
+* XDG_CONFIG_HOME=%CYGWIN_HOME%\\.config
     * Cygwinと共有している、git全体の除外設定
 
 ## Cygwin
